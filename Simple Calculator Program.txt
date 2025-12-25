@@ -1,0 +1,14 @@
+a=int(input("enter the 1st number:"))
+b=int(input("enter the 2rd number:"))
+c=input("enter the operation +,-,/,*,:")
+print("the result is:",end='')
+if c=='+':
+    print(a+b)
+elif c=='-':
+    print(a-b)
+elif c=='/':
+    print(a/b)
+elif c=='*':
+    print(a*b)
+else:
+    print("error : worng operator entered")
