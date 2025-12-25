@@ -1,0 +1,5 @@
+L=[2,58,12,45,66,999,78,1,2,43]
+print(L)
+m=min(L)
+print("the minmum elementis:",m)
+print("index of minmum element is :",L.index(m))

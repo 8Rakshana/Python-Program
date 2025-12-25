@@ -1,0 +1,10 @@
+L=[2,58,95,999,65,32,15,1,7,45]
+n=int(input("enter the numberto be searched:"))
+found=0
+for x in L:
+    if x==n:
+        print("item founnnd t the position :",L.index(n)+1)
+        found=1
+    if found==0:
+       print("item not found")
+       

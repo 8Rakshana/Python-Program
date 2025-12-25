@@ -1,0 +1,4 @@
+from statistics import mean
+L=[2,58,95,21,45,999,75,6,1,2,]
+m=mean(L)
+print("mean of the list is :",m)

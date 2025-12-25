@@ -1,0 +1,2 @@
+C =int(input("enter the charter:"))  
+print("The ASCII value of ""+ C + ""is",C)
